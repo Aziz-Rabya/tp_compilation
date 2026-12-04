@@ -1,0 +1,7 @@
+program exemple;
+var x, y : integer;
+begin
+x := 10;
+if x >= 5 then
+y := x * 2
+end.
