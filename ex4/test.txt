@@ -1,0 +1,10 @@
+x = 1; // premier
+/* deuxieme
+sur deux lignes */
+y := 2; { commentaire Pascal }
+
+{ a } z := 3; { b }
+{ Pascal sur
+deux lignes }
+/** avec des etoiles **/
+w = 4;

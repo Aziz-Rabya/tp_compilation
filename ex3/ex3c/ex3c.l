@@ -11,7 +11,7 @@ ID      [a-zA-Z_][a-zA-Z0-9_]*
 
 auto|break|case|char|const|continue|default|do|double|else|enum|extern   { ECHO; }
 float|for|goto|if|int|long|register|return|short|signed|sizeof|static    { ECHO; }
-struct|switch|typedef|union|unsigned|void|volatile|while|printf                 { ECHO; }
+struct|switch|typedef|union|unsigned|void|volatile|while|printf|main                { ECHO; }
 
 ^[ \t]*"#".*                      { ECHO; }
 \"([^\"\\\n]|\\.)*\"              { ECHO; }

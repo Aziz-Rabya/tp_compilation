@@ -1,0 +1,6 @@
+   
+   bonjour       le       monde   
+
+
+      analyse     lexicale
+fin
